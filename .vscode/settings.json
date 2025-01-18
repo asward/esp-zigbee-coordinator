@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "*.cps": "javascript",
+        "fcntl.h": "c",
+        "string.h": "c"
+    }
+}
